@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+  <head>
+    <title>AI-Based Public Complaint System</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #f0f4ff, #e6f7ff);
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        width: 450px;
+        margin: 100px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+
+      h2 {
+        color: #2c3e50;
+      }
+
+      textarea {
+        width: 100%;
+        height: 120px;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+        resize: none;
+      }
+
+      button {
+        margin-top: 15px;
+        padding: 10px 25px;
+        background-color: #2f80ed;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #1c5fd6;
+      }
+
+      .result {
+        margin-top: 20px;
+        padding: 12px;
+        background-color: #eaf6ff;
+        border-radius: 6px;
+        color: #2c3e50;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>AI-Based Public Complaint System</h2>
+
+      <form method="post">
+        <textarea name="complaint" placeholder="Enter your complaint here...">
+{{ complaint }}</textarea
+        >
+
+        <br />
+        <button type="submit">Predict Category</button>
+      </form>
+
+      {% if prediction %}
+      <div class="result">Predicted Category: {{ prediction }}</div>
+      {% endif %}
+    </div>
+  </body>
+</html>
